@@ -64,5 +64,4 @@ const setModes = (dir: string): void => {
     }
   }
 };
-chmodSync(out, 0o755);
 setModes(out);
