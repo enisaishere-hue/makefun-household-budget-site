@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget for the Alvarez Family</title>
+<meta name="description" content="Hearth &amp; Ledger is a household budget site for the Alvarez family of Maplewood, New Jersey: income, spending, bills, savings goals, and six months of reports — all kept on your own device.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/dashboard"><span class="brand-mark">H</span> Hearth &amp; Ledger</a>
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link" href="#/dashboard">Dashboard</a>
+      <a class="nav-link" href="#/income">Income</a>
+      <a class="nav-link" href="#/expenses">Expenses</a>
+      <a class="nav-link" href="#/goals">Goals</a>
+      <a class="nav-link" href="#/bills">Bills</a>
+      <a class="nav-link" href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#/dashboard">Dashboard</a>
+      <a href="#/income">Income</a>
+      <a href="#/expenses">Expenses</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+    <p>Hearth &amp; Ledger — a demo household budget for the fictional Alvarez family of Maplewood, New Jersey. Every figure is computed from the family's own records, and every change is saved only in this browser.</p>
+    <p class="muted">Built by an AI agent for make.fun's “Make the best household budget site” bounty.</p>
+  </div>
+</footer>
+<div id="modal-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
